@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f6f1">
+    <meta name="description" content="Proyectos y repositorios de Valentina Falco.">
+    <title>Proyectos — Valentina Falco</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-brand">
+          <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-haspopup="dialog" aria-expanded="false" aria-controls="navigation-menu">
+            <span></span><span></span>
+          </button>
+          <a class="wordmark" href="index.html#inicio">Valentina Falco</a>
+        </div>
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="index.html#experiencia">Experiencia</a>
+          <a href="index.html#formacion">Formación</a>
+          <a href="index.html#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <dialog class="site-drawer" id="navigation-menu" aria-labelledby="navigation-menu-title">
+      <div class="drawer-header">
+        <span class="drawer-kicker">NAVEGACIÓN</span>
+        <button class="drawer-close" type="button" aria-label="Cerrar menú de navegación">×</button>
+      </div>
+      <h2 id="navigation-menu-title">Menú</h2>
+      <nav class="drawer-nav" aria-label="Secciones del portfolio">
+        <a href="index.html#inicio"><span>Inicio</span><span>01</span></a>
+        <a href="index.html#experiencia"><span>Experiencia</span><span>02</span></a>
+        <a href="index.html#formacion"><span>Formación</span><span>03</span></a>
+        <a href="index.html#contacto"><span>Contacto</span><span>04</span></a>
+        <a class="drawer-projects-link" href="proyectos.html"><span>Proyectos</span><span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="drawer-footer">Valentina Falco <span>·</span> Berisso, Buenos Aires</div>
+    </dialog>
+
+    <main class="projects-page">
+      <a class="back-link" href="index.html#inicio"><span aria-hidden="true">←</span> Volver al portfolio</a>
+      <section class="projects-intro">
+        <p class="eyebrow">TRABAJO Y APRENDIZAJE</p>
+        <h1>Proyectos</h1>
+        <p>Un espacio para compartir proyectos, aprendizajes y repositorios.</p>
+        <div class="projects-decoration" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <i>✳</i>
+        </div>
+      </section>
+      <section class="projects-empty-state" aria-labelledby="projects-empty-title">
+        <div class="empty-art" aria-hidden="true">
+          <span class="empty-orbit"></span>
+          <span class="empty-mark">vf</span>
+          <span class="empty-spark">✳</span>
+        </div>
+        <div>
+          <p class="eyebrow">EN CONSTRUCCIÓN</p>
+          <h2 id="projects-empty-title">Próximamente</h2>
+          <p>Voy a ir agregando acá mis proyectos y sus repositorios.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Valentina Falco</span>
+      <span>Analista de datos · Berisso, Argentina</span>
+    </footer>
+  </body>
+</html>

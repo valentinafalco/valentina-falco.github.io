@@ -7,23 +7,64 @@
     <meta name="description" content="Valentina Falco, analista de datos y estudiante de Ingeniería en Sistemas.">
     <title>Valentina Falco — Analista de datos</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="wordmark" href="#inicio">Valentina Falco</a>
-      <nav aria-label="Navegación principal">
-        <a href="#experiencia">Experiencia</a>
-        <a href="#formacion">Formación</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
+      <div class="header-inner">
+        <div class="header-brand">
+          <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-haspopup="dialog" aria-expanded="false" aria-controls="navigation-menu">
+            <span></span><span></span>
+          </button>
+          <a class="wordmark" href="#inicio">Valentina Falco</a>
+        </div>
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="#experiencia">Experiencia</a>
+          <a href="#formacion">Formación</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
     </header>
+
+    <dialog class="site-drawer" id="navigation-menu" aria-labelledby="navigation-menu-title">
+      <div class="drawer-header">
+        <span class="drawer-kicker">NAVEGACIÓN</span>
+        <button class="drawer-close" type="button" aria-label="Cerrar menú de navegación">×</button>
+      </div>
+      <h2 id="navigation-menu-title">Menú</h2>
+      <nav class="drawer-nav" aria-label="Secciones del portfolio">
+        <a href="#inicio"><span>Inicio</span><span>01</span></a>
+        <a href="#experiencia"><span>Experiencia</span><span>02</span></a>
+        <a href="#formacion"><span>Formación</span><span>03</span></a>
+        <a href="#contacto"><span>Contacto</span><span>04</span></a>
+        <a class="drawer-projects-link" href="proyectos.html"><span>Proyectos</span><span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="drawer-footer">Valentina Falco <span>·</span> Berisso, Buenos Aires</div>
+    </dialog>
 
     <main>
       <section class="intro" id="inicio">
-        <p class="eyebrow">Berisso, Buenos Aires</p>
-        <h1>Valentina Falco</h1>
-        <p class="role">Analista de datos <span>·</span> Estudiante de Ingeniería en Sistemas</p>
-        <p class="summary">Trabajo con análisis, visualización y automatización de datos. Actualmente me desempeño en el sector público y estudio Ingeniería en Sistemas de Información en la UTN La Plata.</p>
+        <div class="intro-copy">
+          <p class="eyebrow">BERISSO, BUENOS AIRES</p>
+          <h1>Valentina Falco</h1>
+          <p class="role">Analista de datos <span>·</span> Estudiante de Ingeniería en Sistemas</p>
+          <p class="summary">Trabajo con análisis, visualización y automatización de datos. Actualmente me desempeño en el sector público y estudio Ingeniería en Sistemas de Información en la UTN La Plata.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-orbit orbit-large"></div>
+          <div class="hero-orbit orbit-small"></div>
+          <div class="hero-chart">
+            <span style="--bar-height: 34%"></span>
+            <span style="--bar-height: 58%"></span>
+            <span style="--bar-height: 46%"></span>
+            <span style="--bar-height: 78%"></span>
+            <span style="--bar-height: 62%"></span>
+            <span style="--bar-height: 92%"></span>
+            <span class="chart-line"></span>
+          </div>
+          <span class="hero-spark spark-a">✳</span>
+          <span class="hero-spark spark-b">✳</span>
+        </div>
       </section>
 
       <section class="content-section" id="experiencia">

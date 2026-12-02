@@ -14,6 +14,8 @@ GitHub Pages publicará el sitio cuando termine el despliegue.
 ## Personalizar
 
 - `index.html`: presentación, experiencia, formación y datos de contacto.
+- `proyectos.html`: página independiente para los proyectos y repositorios.
 - `styles.css`: paleta, tipografía y diseño responsive.
+- `script.js`: apertura y cierre del menú de navegación.
 
 No requiere dependencias ni proceso de compilación.
